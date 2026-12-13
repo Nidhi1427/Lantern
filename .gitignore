@@ -1,0 +1,5 @@
+lantern.db
+lantern.db-*
+__pycache__/
+dist/
+.openai/
